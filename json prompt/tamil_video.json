@@ -1,0 +1,70 @@
+{
+  "project": "Golden Morning Tamil Village",
+  "input": {
+    "type": "image_to_video",
+    "reference_image": "A Golden Morning in a South Indian Village.webp",
+    "use_image_as": "First frame",
+    "preserve_original": true
+  },
+  "video": {
+    "duration_seconds": 5,
+    "aspect_ratio": "16:9",
+    "resolution": "1080p",
+    "fps": 24,
+    "style": "Ultra-realistic cinematic documentary"
+  },
+  "scene": {
+    "description": "A beautiful peaceful morning in a traditional Thanjavur village. The village is slowly coming alive as villagers enjoy their everyday morning activities.",
+    "environment": "Golden sunrise, soft morning mist, gentle breeze, coconut trees and traditional Tamil tiled-roof houses."
+  },
+  "motion": {
+    "birds": "The flock of birds gently flies across the sunrise sky with realistic wing movements.",
+    "boy": "The young boy slowly raises his pointing hand towards the birds and looks excited.",
+    "elderly_man": "The elderly man gently looks towards the flying birds with a natural smile.",
+    "tea_shop": "The village men casually talk, one man drinks tea and another gently adjusts his newspaper.",
+    "walking_ladies": "The three village ladies slowly walk forward while talking and smiling naturally.",
+    "kolam_woman": "The woman gently moves her hand as she continues drawing the traditional white kolam.",
+    "trees": "Coconut tree leaves and nearby plants sway gently in the morning breeze.",
+    "sunlight": "Warm golden sunlight gradually spreads across the village street."
+  },
+  "camera": {
+    "shot": "Wide-angle establishing shot",
+    "movement": "Very slow cinematic push-in",
+    "stability": "Smooth and steady",
+    "focus": "Maintain the entire village scene in focus",
+    "transitions": "None"
+  },
+  "lighting": {
+    "type": "Natural sunrise",
+    "tone": "Warm golden yellow, soft orange and pastel pink",
+    "effects": "Subtle morning mist and natural shadows"
+  },
+  "audio": {
+    "enabled": true,
+    "sound_effects": [
+      "Birds chirping",
+      "Gentle morning breeze",
+      "Village people chatting softly",
+      "Tea cups clinking",
+      "Distant rooster crowing"
+    ],
+    "background_music": "Soft traditional Tamil instrumental music",
+    "dialogue": "None"
+  },
+  "negative_prompt": [
+    "Do not change the original image",
+    "Do not change people's faces or clothing",
+    "Do not add or remove people",
+    "No distorted faces or extra limbs",
+    "No unnatural body movements",
+    "No exaggerated gestures",
+    "No camera shaking",
+    "No sudden zoom",
+    "No scene transitions",
+    "No artificial lighting",
+    "No modern buildings or vehicles",
+    "No text or watermark",
+    "No cartoon effects"
+  ],
+  "final_instruction": "Animate the uploaded photograph into a realistic 5-second cinematic video. Preserve the original composition, characters, architecture and cultural details. Use subtle, coordinated movements to bring the village to life. The result should look like a real video recorded in a peaceful Tamil Nadu village during sunrise, not an AI-generated animation."
+}

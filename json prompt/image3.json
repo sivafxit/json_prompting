@@ -1,0 +1,45 @@
+
+{
+  "subject": {
+    "description": "A peaceful early morning in a traditional Tamil Nadu village, showing a young village boy and an elderly man standing together and watching birds fly across the sky. Nearby, villagers are enjoying their daily morning routines.",
+    "people": [
+      "A young Tamil village boy and an elderly man watching a flock of birds flying together",
+      "A few village men sitting at a roadside tea shop, chatting, drinking tea and reading newspapers",
+      "A group of three or four Tamil village ladies walking together and talking",
+      "A Tamil woman wearing a traditional cotton saree, drawing an intricate white kolam in front of her house"
+    ]
+  },
+  "setting": {
+    "place": "A traditional village in Thanjavur district, Tamil Nadu, South India",
+    "era": "Contemporary rural Tamil Nadu",
+    "time_of_day": "Early morning, just as the sun begins to rise",
+    "cultural_details": "Margazhi morning kolam tradition, traditional Tamil tiled-roof houses, front verandas (thinnai), coconut trees, village tea shops, cotton sarees and white veshti"
+  },
+  "lighting": "Soft golden sunrise light spreading across the village, gentle orange and pink hues in the sky, natural shadows and a slight morning mist",
+  "camera": {
+    "shot": "Close-up",
+    "lens": "35mm wide-angle lens",
+    "angle": "Eye-level perspective, capturing the village naturally"
+  },
+  "palette": [
+    "Warm golden yellow",
+    "Natural leaf green",
+    "Earthy brown",
+    "Soft sky blue",
+    "Traditional cotton saree colours"
+  ],
+  "style": "Ultra-realistic cinematic documentary photography, authentic Tamil village atmosphere, natural human expressions, realistic architecture, detailed textures and nostalgic storytelling",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Modern city buildings and skyscrapers",
+    "Heavy traffic and modern vehicles",
+    "Western architecture and clothing",
+    "Artificial lighting",
+    "Cartoon or illustration style",
+    "Unnatural human poses",
+    "Distorted faces and extra limbs",
+    "Overly saturated colours",
+    "Crowded or cluttered composition",
+    "Text, logos and watermarks"
+  ]
+}
